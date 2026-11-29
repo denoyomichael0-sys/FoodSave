@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- FoodSave website. Keep index.html, logo.png and logo-shield.png in the same folder, then open index.html with Live Server in VS Code. --><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>FoodSave — Save Food, Save Money</title>
+<!-- FoodSave website. Keep index.html, logo.png, logo-shield.png, and promo.mp4 in the same folder, then open index.html with Live Server in VS Code. --><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>FoodSave — Save Food, Save Money</title>
 <link rel="icon" type="image/png" href="logo-shield.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;800&display=swap" rel="stylesheet">
 <style>
@@ -22,6 +22,7 @@ section{padding:64px 0}.alt{background:var(--soft)}.grid2{display:grid;grid-temp
 .btn{display:inline-block;background:var(--o);color:#fff;border:0;padding:12px 24px;border-radius:99px;font:600 1rem Poppins,sans-serif;text-decoration:none;cursor:pointer}.btn:hover{filter:brightness(1.08)}.btn.ghost{background:none;color:var(--g);border:2px solid var(--g)}.btn.g{background:var(--btn)}.btn:disabled{opacity:.5;cursor:not-allowed}.btns{display:flex;gap:12px;flex-wrap:wrap}
 .hl{text-align:center;background:var(--card);border-radius:28px;padding:24px;border:1px solid var(--line)}.hl img{max-height:340px}
 .stat b{display:block;font-size:2rem;color:var(--o);font-weight:800}.steps{counter-reset:s}.steps .card::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--o);color:#fff;font-weight:700;margin-bottom:10px}
+.vid-box{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:14px;margin:20px 0 36px;box-shadow:0 16px 40px #0002}.vid-box video{width:100%;aspect-ratio:16/9;display:block;border-radius:14px;background:#16381a}.vid-cap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:10px 4px 2px;font-size:.86rem;color:var(--mut)}
 .tabs{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap}.tabs button{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 18px;border-radius:99px;font:500 .92rem Poppins,sans-serif;cursor:pointer}.tabs button[aria-selected=true]{background:var(--btn);color:#fff;border-color:var(--btn)}
 .phone{max-width:350px;margin:auto;border:10px solid #1b1b1b;border-radius:38px;background:var(--card);overflow:hidden;box-shadow:0 20px 50px #0003}.ph{background:var(--btn);color:#fff;padding:14px 16px;font-weight:600;text-align:center}.pb{height:480px;overflow:auto;padding:12px;font-size:.88rem}
 .chips{display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap}.chips button{border:1px solid var(--line);background:var(--soft);color:var(--ink);border-radius:99px;padding:3px 12px;cursor:pointer;font:inherit}.chips button.on{background:var(--btn);color:#fff}
@@ -51,7 +52,19 @@ footer{background:#24402b;color:#e8efe8;padding:36px 0;font-size:.88rem}footer a
 <div class="cards steps"><div class="card"><h3>Identify surplus</h3>Business spots unsold food that is still safe to sell.</div><div class="card"><h3>Pass the safety check</h3>Complete the Food Safety Check &amp; Verification.</div><div class="card"><h3>Post a Rescue Deal</h3>Add price, quantity, pickup time and place.</div><div class="card"><h3>Reserve</h3>Nearby customers browse, filter and reserve.</div><div class="card"><h3>Pick up &amp; enjoy</h3>Collect during the pickup window. Impact is recorded.</div></div>
 <div class="cards" style="margin-top:28px"><div class="card"><div class="ic">🎓</div><h3>Students &amp; consumers</h3>Affordable, ready-to-eat meals close to campus and home.</div><div class="card"><div class="ic">🏪</div><h3>Local food businesses</h3>Recover value from food that has already cost money to make.</div><div class="card"><div class="ic">🌱</div><h3>Community &amp; planet</h3>Less food waste and more responsible consumption.</div></div></div></section>
 
-<section id="prototype"><div class="w grid2"><div><h2>Our Prototype</h2><p class="lead">A working demo of the FoodSave platform for customers, businesses and administrators. Everything is clickable, and the sample data is for demonstration only.</p>
+<section id="prototype"><div class="w">
+<span class="tag">🎬 1-Minute Walkthrough</span>
+<h2>Our Prototype</h2>
+<p class="lead">Watch how FoodSave connects surplus meals with nearby students, then test the interactive demo below.</p>
+<div class="vid-box">
+<video controls playsinline preload="metadata">
+<source src="promo.mp4" type="video/mp4">
+<source src="video_1.mp4" type="video/mp4">
+Your browser does not support HTML5 video.
+</video>
+<div class="vid-cap"><span><b>FoodSave Promo</b> · Discount → Reserve → Pick up</span><a href="#demo-app" style="color:var(--o);font-weight:600;text-decoration:none">Jump to interactive demo ↓</a></div>
+</div>
+<div class="grid2" id="demo-app"><div><h3>Interactive Platform Demo</h3><p class="mut">Switch between Customer, Business, and Admin views. Everything is clickable, and the sample data is for demonstration only.</p>
 <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-t="c">👤 Customer</button><button role="tab" aria-selected="false" data-t="b">🏪 Business</button><button role="tab" aria-selected="false" data-t="a">🛠️ Admin</button></div>
 <div id="tip" class="card"></div>
 <h3 style="margin-top:20px">Key features</h3><ul class="mut"><li><b>Customers:</b> Rescue Deal marketplace, search and filter, reservation, pickup info, history</li><li><b>Businesses:</b> account, surplus listing, listing management, reservation monitoring</li><li><b>Admins:</b> user and business management, listing and transaction monitoring, food-rescue tracking</li></ul></div>
@@ -60,7 +73,7 @@ footer{background:#24402b;color:#e8efe8;padding:36px 0;font-size:.88rem}footer a
 <div id="p-b" hidden><h3>Create Rescue Deal</h3><label for="bn">Item name</label><input id="bn" placeholder="e.g. Pandesal (12 pcs)"><div class="two"><div><label for="bc">Category</label><select id="bc"><option>Meals</option><option>Bakery</option><option>Drinks</option></select></div><div><label for="bq">Quantity</label><input id="bq" type="number" min="1" value="5"></div></div><div class="two"><div><label for="bo">Original ₱</label><input id="bo" type="number" min="1" value="100"></div><div><label for="bp">Deal ₱</label><input id="bp" type="number" min="1" value="60"></div></div><label for="bt">Pick up by</label><input id="bt" type="time" value="17:00">
 <p id="bs" class="bad" style="margin:12px 0 6px"></p><button class="btn g" id="bg" style="width:100%">Create Deal</button></div>
 <div id="p-a" hidden><div id="lg"><h3>Admin Panel</h3><label for="au">Username</label><input id="au" autocomplete="off"><label for="ap">Password</label><input id="ap" type="password" autocomplete="off"><button class="btn g" id="al" style="width:100%;margin-top:14px">Login</button><p class="mut" style="font-size:.8rem;text-align:center">Demo account: <b>admin</b> / <b>admin123</b></p></div><div id="ad" hidden></div></div>
-</div></div></div></section>
+</div></div></div></div></section>
 
 <section class="alt" id="safety"><div class="w"><span class="tag">✅ New feature</span><h2>Food Safety Check &amp; Verification</h2><p class="lead">Trust is what makes surplus food work. Before a Rescue Deal goes live, the business completes this check. Only verified listings get the ✓ badge.</p>
 <div class="grid2" style="align-items:start"><div id="cl"></div>
@@ -112,7 +125,7 @@ function bStat(){const s=$('#bs'),g=$('#bg');s.className=code?'ok':'bad';s.inner
 $('#bg').onclick=()=>{const n=$('#bn').value.trim(),p=+$('#bp').value,o=+$('#bo').value,q=+$('#bq').value;if(!n||!(p>0)||!(o>0)||!(q>0))return toast('Please fill in every field.');if(p>=o)return toast('Deal price must be lower than the original price.');
 deals.unshift({e:{Meals:'🍱',Bakery:'🥐',Drinks:'🥤'}[$('#bc').value],n,b:'Your Business',c:$('#bc').value,p,o,q,t:'by '+$('#bt').value});nPost++;log.unshift(['Just now','Your Business','Posted '+n,'Listing']);code=null;bStat();$('#bn').value='';rDeals();rVerdict();toast('Deal posted! Check the Customer tab.')};
 $('#al').onclick=()=>{if($('#au').value==='admin'&&$('#ap').value==='admin123'){admin=true;rAdmin()}else toast('Wrong login. Use admin / admin123.')};
-function rAdmin(){$('#lg').hidden=admin;$('#ad').hidden=!admin;if(!admin)return;const rescued=deals.reduce((s,d)=>s+0,0)+nRes;
+function rAdmin(){$('#lg').hidden=admin;$('#ad').hidden=!admin;if(!admin)return;
 $('#ad').innerHTML=`<div class="stats4"><div><b>25</b>Users</div><div><b>${new Set(deals.map(d=>d.b)).size}</b>Businesses</div><div><b>${deals.length}</b>Listings</div><div><b>${nRes}</b>Food rescued</div></div><h3>Recent activity</h3><table>${log.slice(0,6).map(r=>`<tr><td>${r[0]}</td><td><b>${esc(r[1])}</b><br>${esc(r[2])}</td><td class="ok">${r[3]}</td></tr>`).join('')}</table><button class="btn ghost" id="lo" style="width:100%;margin-top:12px">Logout</button>`;$('#lo').onclick=()=>{admin=false;rAdmin()}}
 /* ---- food safety ---- */
 const items=[['a','Food was kept hot (60°C or above) or cold (5°C or below) the whole time',1],['b','No off smell, slimy texture, mold or discoloration',1],['c','Packed in clean, covered, food-grade containers',1],['d','Labeled with item name, time prepared and pickup deadline',0],['e','Allergens declared (peanuts, shellfish, eggs, milk, wheat, soy)',0],['f','Clean hands or gloves used; raw and cooked foods kept separate',0],['g','Business meets local sanitary permit and health card requirements',0]];
